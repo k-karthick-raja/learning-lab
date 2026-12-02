@@ -1,0 +1,100 @@
+class heap{
+    int arr[];
+    int size;
+    heap(){
+        arr=new int[100];
+        size=0;
+    }
+}
+class Main {
+    public static void insert(heap hp,int val)
+    {
+        int idx=hp.size;
+        hp.size=hp.size+1;
+        hp.arr[idx]=val;
+        while(idx>0)
+            {
+                int parent=(idx-1)/2;
+                if(hp.arr[parent]<hp.arr[idx])
+                {
+                    int temp=hp.arr[parent];
+                    hp.arr[parent]=hp.arr[idx];
+                    hp.arr[idx]=temp;
+
+                    idx=parent;
+                }
+                else
+                {
+                    break;
+                }
+            }
+    }
+    public static void delete(heap hp)
+    {
+        int temp=hp.arr[0];
+        hp.arr[0]=hp.arr[hp.size-1];
+        hp.arr[hp.size-1]=temp;
+        hp.size--;
+        int idx=0;
+        while(idx<hp.size)
+            {
+                int left=2*idx+1;//50
+                int right=idx*2+2;//55
+                int largest=idx;
+                if(left<hp.size&&hp.arr[left]>hp.arr[largest])
+                {
+                    largest=left;
+                }
+                if(right<hp.size&&hp.arr[right]>hp.arr[largest])
+                {
+                    largest=right;
+                }
+
+                if(largest!=idx)
+                {
+                    int temp1=hp.arr[idx];
+                    hp.arr[idx]=hp.arr[largest];
+                    hp.arr[largest]=temp1;
+                     
+                    idx=largest;
+                }
+                else
+                {
+                    break;
+                }
+                
+            }
+    }
+    public static void main(String[] args) {
+        heap hp=new heap();
+        hp.arr[0]=60;
+        hp.size++;
+        insert(hp,50);
+        insert(hp,40);
+        insert(hp,20);
+        insert(hp,30);
+        
+        for(int i=0;i<hp.size;i++)
+            {
+                System.out.print(hp.arr[i]+" ");
+            }
+        insert(hp,55);
+        System.out.println();
+        for(int i=0;i<hp.size;i++)
+            {
+                System.out.print(hp.arr[i]+" ");
+            }
+        int actualsize=hp.size;
+        System.out.println();
+        //heapsort
+        for(int i=0;i<actualsize;i++)
+        {
+            delete(hp);
+        }
+         for(int i=0;i<actualsize;i++)
+            {
+                System.out.print(hp.arr[i]+" ");
+            }
+        
+    }
+}

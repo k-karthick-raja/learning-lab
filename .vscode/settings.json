@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./DSA/Socon/Week-05/Day-01"
+    ]
+}
