@@ -1,4 +1,4 @@
-# Dart OOP Cheat Sheet — Lesson 7 + 8
+# Dart Cheat Sheet — Lessons 7 + 8 + 9
 
 ## Class and Object
 - class = mould, object = piece
@@ -47,3 +47,18 @@
 ## One Lines
 - class = mould, object = piece, const = one piece reused, == = same piece check
 - extends = free parent, abstract = idea only, implements = full promise, with = extra power
+
+## Async — Future (Lesson 9)
+- Future = token, result coming later (API, file, database)
+- `Future<int>` = int when ready, `Future<void>` = only work finishes
+- Dart does not wait by default, next line runs first
+- `await` = wait here, then continue; needs `async`; UI does not freeze
+- `async` function always returns a Future
+- Queue trap: zero delay also queues — `1, 3, 2` order
+- Error: `try { await ... } catch (e) { fallback }`
+- No-await way: `.then(...)` success, `.catchError(...)` error
+- `Future.wait` = many calls together, faster than one by one
+- Flutter `FutureBuilder`: waiting (spinner), data, error
+
+## One Line — Lesson 9
+- Future = result later, await = wait here, queue = current code first
