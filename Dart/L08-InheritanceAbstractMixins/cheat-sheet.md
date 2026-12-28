@@ -76,3 +76,10 @@
 
 ## One Line — Lesson 10
 - Future = one later, Stream = many over time, listen = cancel marakkadha
+
+## Phase 1 Exit Test — PASS (28 Dec 2026)
+- Explain 3/3, predicts 10/10, write pass with one named gap
+- Named constructor shape: `Sweet.free(this.name) : price = 0;`
+- Use it direct: `var s = Sweet.free('laddu');` — no `=>`, no `s.free(...)`
+- Gap to drill: named-constructor writing inside DSA warm-ups
+- Next: Phase 2 DSA — arrays/hash maps, 6-step split
