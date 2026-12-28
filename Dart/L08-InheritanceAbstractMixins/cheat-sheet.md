@@ -1,4 +1,4 @@
-# Dart Cheat Sheet — Lessons 7 + 8 + 9
+# Dart Cheat Sheet — Lessons 7 + 8 + 9 + 10
 
 ## Class and Object
 - class = mould, object = piece
@@ -62,3 +62,17 @@
 
 ## One Line — Lesson 9
 - Future = result later, await = wait here, queue = current code first
+
+## Stream (Lesson 10)
+- Future = one result later, Stream = many results over time
+- `async*` = stream function, `yield` = give one value, function continues
+- `return` stops function, `yield` continues function
+- `listen((n) => print(n))` = hear every value, next line runs first
+- Stream error: `onError: (e) => ...` in listen
+- Cancel must: `sub.cancel()` — illana memory leak
+- `await for` = listen in order, waits for stream finish
+- Flutter `StreamBuilder`: waiting, data, error
+- BLoC state is a Stream — new state, UI rebuild
+
+## One Line — Lesson 10
+- Future = one later, Stream = many over time, listen = cancel marakkadha
