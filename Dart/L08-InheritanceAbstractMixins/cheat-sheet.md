@@ -94,5 +94,8 @@
 - Duplicate check: Set dhaan, index thevai illa; `var s = <int>{};` `s.contains(x)` `true/false` small letter
 - Syntax traps: `<int, int>` comma, `containsKey(...)` round bracket, `seen[need]!`, set literal `<int>{}` illana Map
 
+- Repeated lookup signals: 1 already paathoma (duplicate/seen), 2 pair iruka (complement), 3 evlo vaati varudhu (frequency), 4 brute inner-loop search = notebook fast pannum
+- Simple test: thedurom nu feel panna hash map
+
 ## One Line — DSA Day 1
 - Repeated lookup = hash map notebook
