@@ -99,3 +99,13 @@
 
 ## One Line — DSA Day 1
 - Repeated lookup = hash map notebook
+
+## DSA Day 2 — Frequency + Anagram (29 Dec 2026)
+- Frequency: value -> count notebook; `map[n] = (map[n] ?? 0) + 1;` first time null so 0+1
+- One pass O(n) time, O(n) space
+- Anagram: length check first, count both strings, compare loop key by key
+- Map `==` trap: reference check dhaan, same content irundhaalum false; compare loop venum
+- Spelling: `length` not `lenth`
+
+## One Line — DSA Day 2
+- Evlo vaati = frequency map, map compare loop dhaan
