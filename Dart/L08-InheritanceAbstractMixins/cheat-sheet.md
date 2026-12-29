@@ -83,3 +83,16 @@
 - Use it direct: `var s = Sweet.free('laddu');` — no `=>`, no `s.free(...)`
 - Gap to drill: named-constructor writing inside DSA warm-ups
 - Next: Phase 2 DSA — arrays/hash maps, 6-step split
+
+## DSA Day 1 — Arrays + Hash Map (29 Dec 2026)
+- Method: split -> trace table -> skeleton -> code; no code before splitting
+- 6 steps: say back input/output, split small, brute force in words, find pattern, code, test + complexity aloud
+- Hash map = notebook: seen value -> index; `var seen = <int, int>{};`
+- Two Sum: `need = target - nums[i]`; `seen.containsKey(need)` true na return `[seen[need]!, i]`, illana `seen[nums[i]] = i`
+- Output indices, numbers illa
+- Complexity: brute O(n^2), hash map one pass O(n) time, notebook O(n) space
+- Duplicate check: Set dhaan, index thevai illa; `var s = <int>{};` `s.contains(x)` `true/false` small letter
+- Syntax traps: `<int, int>` comma, `containsKey(...)` round bracket, `seen[need]!`, set literal `<int>{}` illana Map
+
+## One Line — DSA Day 1
+- Repeated lookup = hash map notebook
