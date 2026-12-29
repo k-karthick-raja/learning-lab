@@ -83,3 +83,11 @@ bool hasDuplicate(List<int> nums) {
 | Repeated lookup | Hash map notebook |
 
 ***Repeated lookup = hash map notebook.***
+
+# Repeated Lookup Signals — Hash Map Eppo?
+
+- Signal 1: Already paathoma? Duplicate / seen check
+- Signal 2: Pair iruka? Two Sum complement check
+- Signal 3: Evlo vaati varudhu? Frequency count
+- Signal 4: Brute force inner-loop search — notebook fast pannum
+- Simple test: thedurom nu feel panna, hash map
