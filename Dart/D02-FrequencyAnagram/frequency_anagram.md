@@ -1,3 +1,9 @@
+# Pattern ID Card — Frequency Map
+
+| Signal | Cheat steps | Complexity brute -> better | Trap | One line |
+|---|---|---|---|---|
+| Evlo vaati varudhu? Same letters, different order? | 1. Length check first (anagram) 2. Count map: `(map[key] ?? 0) + 1` 3. Compare loop, key by key | Brute O(n^2) / sort O(n log n) -> Frequency map O(n) time, O(n) space | Map `==` false dhaan, compare loop dhaan; `length` spelling; `?? 0` marakkadha | Evlo vaati = frequency map, map compare loop dhaan |
+
 # Frequency Count — Evlo Vaati Varudhu?
 
 - Signal: "evlo vaati varudhu?" — count problem, frequency map
