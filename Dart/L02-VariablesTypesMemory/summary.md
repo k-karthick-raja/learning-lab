@@ -2,8 +2,8 @@
 |---------|------------------|
 | `var` | Type locked from the first value. Label moves only to same type. |
 | `dynamic` | No type lock, no safety net. Runtime errors. |
-| `final` | Label locked. Box contents can change. |
-| `const` | Label and box locked. Frozen at compile time. |
+| `final` | Label locked after one set. A mutable box inside can still change. |
+| `const` | Label and box locked. Value fixed at compile time, same value reused. |
 | `String?` | The box can be empty (null). |
 | `??` | Backup value when null. |
 | `?.` | Safe access. Null in, null out, no crash. |
