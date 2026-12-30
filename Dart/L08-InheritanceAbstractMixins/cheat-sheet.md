@@ -109,3 +109,14 @@
 
 ## One Line — DSA Day 2
 - Evlo vaati = frequency map, map compare loop dhaan
+
+## DSA Day 3 — Two Pointers (30 Dec 2026)
+- Signal: sorted list + pair, or rendu end compare
+- Left start, right end, `while (left < right)` meet varaikum
+- Sorted pair: sum > target na `right--`, sum < target na `left++`, equal na `[left, right]`
+- Brute two loops O(n^2); two pointers O(n) time, O(1) space, notebook thevai illa
+- Unsorted pair na hash map dhaan; sorted na two pointers space win
+- Palindrome: `s[left] == s[right]` na rendu-me move, mismatch na false; reverse-compare brute O(n) space
+
+## One Line — DSA Day 3
+- Sorted pair = two pointers, rendu end meet
