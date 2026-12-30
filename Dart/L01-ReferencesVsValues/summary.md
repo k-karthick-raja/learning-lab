@@ -5,10 +5,10 @@
 | `b = a` (list) | Second label on the same box. No new box. |
 | Mutating | `b.add(3)` changes the shared box. Both labels see it. |
 | Rebinding | `b = [9, 9]` moves only the `b` label. |
-| Spread `[...list, item]` | New list. Original unchanged. |
+| Spread `[...list, item]` | New list (shallow copy). Original unchanged, nested objects still shared. |
 | Map spread `{...map, k: v}` | New map. Original unchanged. |
 | `where(...).toList()` | Filter into a new list. Original unchanged. |
-| BLoC emit | Emit a new list, or the UI will not rebuild. |
+| BLoC emit | Emit a new object/list. Same reference = no change seen, no rebuild. |
 | Garbage collection | No label points to it = Dart removes it. |
 
 # Most Important Lessons
