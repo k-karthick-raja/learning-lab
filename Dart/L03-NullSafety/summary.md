@@ -8,7 +8,7 @@
 | Local copy fix | `final o = owner;` then check `o`. |
 | `List<String>?` | Box itself can be null. Items are always String. |
 | `List<String?>` | Box always exists. Items can be null. |
-| `?.` | Safe. Null in, null out. Never crashes. |
+| `?.` | Safe on null. Null receiver gives null, no crash. |
 | `??` | Backup value. Does not assign. |
 | `!` | A bet. Wrong bet = crash. |
 
