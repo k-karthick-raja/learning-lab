@@ -18,4 +18,4 @@
 - Symbols carry the meaning. Read `{ }`, `[ ]`, `?` before words.
 - Named parameter without required, default, or nullable is a compile error.
 - Named call syntax works only for named parameters. Positional function with named call is an error.
-- Flutter widgets are named parameters. `child` is required, `onPressed` is a function value.
+- Flutter widgets use named parameters. Some are `required` (like `Text` data), many are optional; `onPressed` is a function value.
