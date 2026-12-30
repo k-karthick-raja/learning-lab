@@ -3,9 +3,10 @@
 | DSA method | Split -> trace -> skeleton -> code |
 | Hash map | Notebook of seen values |
 | Two Sum | Need = target - current, check notebook |
-| Complexity | One pass O(n) time, notebook O(n) space |
+| Complexity | Brute O(n^2). Notebook one pass O(n) time, O(n) space |
 | Duplicate check | Set, seen or not only |
 | Pattern signal | Repeated lookup = hash map |
+| Lookup signals | Already paathoma, pair iruka, evlo vaati, inner-loop search |
 
 # Most Important Lessons
 
