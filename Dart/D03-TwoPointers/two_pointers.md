@@ -1,3 +1,9 @@
+# Pattern ID Card — Two Pointers
+
+| Signal | Cheat steps | Complexity brute -> better | Trap | One line |
+|---|---|---|---|---|
+| Sorted list + pair, or rendu end compare (palindrome) | 1. Left start, right end 2. Sum perusu `right--`, chinna `left++` 3. Equal na answer, meet varaikum | Brute O(n^2) time -> Two pointers O(n) time, O(1) space | List sorted illana work aagadhu, hash map dhaan; `else if` space | Sorted pair = two pointers, rendu end meet |
+
 # Two Pointers — Rendu End Meet
 
 - Signal: sorted list + pair problem, or rendu end compare
