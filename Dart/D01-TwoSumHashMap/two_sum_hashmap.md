@@ -1,3 +1,9 @@
+# Pattern ID Card — Hash Map Notebook
+
+| Signal | Cheat steps | Complexity brute -> better | Trap | One line |
+|---|---|---|---|---|
+| Repeated lookup: already paathoma? pair iruka? evlo vaati? | 1. Need = target - current 2. Notebook-la need iruka check 3. Illana save value -> index, next | Brute O(n^2) time -> Hash map O(n) time, O(n) space | Output indices, numbers illa; `containsKey(need)` round brackets; `seen[need]!` | Repeated lookup = hash map notebook |
+
 # DSA Method — Split First, Code Later
 
 - Step 1: Read and say it back — input, output, limits
