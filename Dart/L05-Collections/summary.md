@@ -4,14 +4,13 @@
 |---|---|
 | List `[ ]` | Ordered values, duplicates allowed, index from 0. |
 | Set `{ }` | Unique values only. Duplicate is silently ignored, no error. |
-| Map `{ key: value }` | Key-value pairs. Keys unique. Mostly JSON. |
+| Map `{ key: value }` | Key-value pairs. Keys unique. JSON decodes into a Map. |
 | Missing map key | Gives null, no crash. Use `??` backup. |
 | Wrong list index | RangeError crash. |
 | Map assignment | Key exists = update, key missing = add. |
 | `remove` vs `removeAt` | `remove` by value, `removeAt` by index. |
-| Spread `...` | Copies into a new collection. Original unchanged. |
+| Spread `...` | Shallow copy into a new collection. Original unchanged, nested objects shared. |
 | Collection-if | `if` inside children list shows or hides a widget. |
-| Case sensitivity | `'halwa'` and `'Halwa'` are different values. |
 
 # Most Important Lessons
 - Symbols carry the meaning. `[ ]` List, `{ }` Set or Map, `key: value` means Map.
